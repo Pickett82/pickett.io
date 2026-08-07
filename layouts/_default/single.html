@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <article>
+    <h2>{{ .Title }}</h2>
+    <time>{{ .Date.Format "2 January 2006" }}</time>
+    {{ .Content }}
+  </article>
+{{ end }}
