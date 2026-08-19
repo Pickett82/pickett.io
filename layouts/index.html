@@ -1,9 +1,19 @@
 {{ define "main" }}
-  <ul>
-    {{ range (where .Site.RegularPages "Type" "posts") }}
-      <li>
-        <a href="{{ .RelPermalink }}">{{ .Title }}</a> — {{ .Date.Format "2 January 2006" }}
-      </li>
-    {{ end }}
-  </ul>
+{{ range where .Site.RegularPages "Type" "posts" }}
+<article>
+  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <p class="byline">
+    <time datetime='{{ .Date.Format "2006-01-02" }}' pubdate>
+      {{ .Date.Format (default "2006-01-02" .Site.Params.dateFormat) }}
+    </time>
+  </p>
+  {{ .Summary }}
+  {{ if .Truncated }}
+  <p><a href="{{ .RelPermalink }}">More &rarr;</a></p>
+  {{ end }}
+</article>
+<hr>
+{{ else }}
+<p>{{ i18n "no-posts" }}</p>
+{{ end }}
 {{ end }}

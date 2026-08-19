@@ -1,0 +1,6 @@
+<small>
+  {{ $parts := slice }}
+  {{ with .Site.Copyright }}{{ $parts = $parts | append . }}{{ end }}
+  {{ with .Site.Params.madeWith }}{{ $parts = $parts | append (markdownify .) }}{{ end }}
+  {{ delimit $parts " | " | safeHTML }}
+</small>

@@ -1,9 +1,22 @@
 baseURL = 'https://example.org/'
 locale = 'en-us'
 title = 'My Blog'
+theme = 'hugo-bearcub'
+
+enableRobotsTXT = true
+
+[markup]
+  [markup.highlight]
+    lineNos = true
+    noClasses = false
 
 [params]
   description = 'My Blog'
+  favicon = 'images/favicon.png'
+  themeStyle = 'original'
+  generateSocialCard = false
+  [params.author]
+    name = 'James'
 
 [pagination]
   pagerSize = 10
