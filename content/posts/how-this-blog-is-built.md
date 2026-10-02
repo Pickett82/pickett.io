@@ -6,6 +6,22 @@ title = 'How This Blog Is Built'
 
 I've wanted a place to write up the projects I work on for a while, and I finally got round to setting one up. Figured the first post might as well be about the blog itself, since the setup was a small project in its own right.
 
+inspired by Simon Willis one post on blogging and with how easy it is to get started now, i thought I'd set myself up with a blog. I've wanted to for a wh8le to have somewhere to write up 
+ my various experiments and random thoughts. also as a good way of exercising the writing part off my brain
+
+Itsaslo easy to do. I have had the general structure in my head for ages. 
+I've had an agent initialize a repository and set up pipelines to getme90%  there. All that's left is to hook it up to my long dormant vanity domain and write some content
+
+Despite the temptation I'm not going to let ai do any writing or me. There's some uncanny creepily cheery quality about ai write content and it defeats the purpose of having the site. 
+
+Static content is simple. Less to go wfong
+ Can easily switch fomat. Can use any editor I want anywhere any device. Git gives megoidversion control branching and history
+
+Gone with azurestaticweb appsfreetier for cost reaons
+
+
+
+
 The short version: it's a static site built with Hugo, hosted on Azure Static Web Apps, deployed automatically from GitHub whenever I push a new post.
 
 ## Why static
